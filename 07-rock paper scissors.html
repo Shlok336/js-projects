@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rock Paper Scissors</title>
+</head>
+<body> 
+    <p>Rock Paper Scissors</p>
+    <button onclick="
+    const compmove = func();
+    result('rock');
+    ">Rock</button>
+
+    <button onclick="
+    result('paper');
+    ">Paper</button>
+
+    <button onclick="
+    result('scissors');
+    ">Scissors</button>
+
+  <script>
+    function result(playermove){
+        const compmove = func();
+        if (playermove === 'rock'){
+            if(compmove==='rock'){
+                alert(`computer chose ${compmove}\nDraw`);
+            }
+            else if(compmove==='paper'){
+                alert(`computer chose ${compmove}\nLost`);
+            }
+            else{
+                alert(`computer chose ${compmove}\nWon`);
+            }
+        }
+        else if(playermove==='paper'){
+            if(compmove==='rock'){
+                alert(`computer chose ${compmove}\nWon`);
+            }
+            else if(compmove==='paper'){
+                alert(`computer chose ${compmove}\nDraw`);
+            }
+            else{
+                alert(`computer chose ${compmove}\nLost`);
+            }
+        }
+        else{
+            if(compmove==='rock'){
+                alert(`computer chose ${compmove}\nLost`);
+            }
+            else if(compmove==='paper'){
+                alert(`computer chose ${compmove}\nWon`);
+            }
+            else{
+                alert(`computer chose ${compmove}\nDraw`);
+            }
+        }
+    }
+    function func(comp){
+        const random1=Math.random()
+        let compmove='';
+        if(random1 <= 1/3){
+            compmove = 'rock';
+        }
+        else if(random1 > 1/3 && random1<=2/3){
+            compmove='paper';
+        }
+        else{
+            compmove='scissor';
+        }
+       
+        return compmove;
+    }
+  </script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+

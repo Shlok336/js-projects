@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM</title>
+    <style>
+        body{
+            font-family: Arial;
+        }
+        .JS-button{
+            border: none;
+            background-color: black;
+            color: white; 
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-left: 15px;
+            padding-right: 15px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor:pointer;
+            margin-bottom: 30px;
+        }
+        .is-subscribed{
+            background-color:rgb(240, 240, 240);
+            color:black;
+        }
+        .cost-button{
+            background-color: green;
+            color: white;
+            border:none;
+            padding: 12px;
+            cursor: pointer;
+        }
+        .cost-input{
+            font-size: 15px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body> 
+  <p>YouTube Subscribe Button</p>
+  <button onclick="
+      sub();
+  " class="JS-button">Subscribe</button>
+  <p>Amazon Shipping Calculator</p>
+  <input placeholder="Cost of Order" class="cost cost-input" onkeydown="
+    keyclick(event);
+  ">
+  <button class="cost-button"
+    onclick="
+    calculatecost();
+  " >Calculate</button>
+  <p class="js-costval "></p>
+  <script>
+    function keyclick(event){
+      if(event.key==='Enter'){
+        calculatecost();
+      }
+    }
+    function sub(){
+      const buttonelement= document.querySelector('.JS-button');
+       if(buttonelement.innerText === 'Subscribe'){
+        buttonelement.innerHTML='Subscribed';
+        buttonelement.classList.add("is-subscribed");
+       }
+       else{
+        buttonelement.innerHTML='Subscribe';
+        buttonelement.classList.remove("is-subscribed");
+       }   
+    }
+    function calculatecost(){
+      const cost=document.querySelector('.cost');
+      let costval=Number(cost.value);
+      if(costval < 40){
+        costval = costval+10;
+      }
+      document.querySelector('.js-costval').innerHTML=`$${costval}`;
+    }
+    
+
+  </script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+

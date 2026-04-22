@@ -1,0 +1,45 @@
+body{
+    font-family: Arial;
+}
+.js-todo-list,.js-input-grid{
+    display: grid;
+    grid-template-columns: 200px 150px 100px;
+    column-gap: 10px;
+    row-gap: 10px;
+    align-items: center;
+    font-size: 15px;
+}
+.js-input-grid{
+    margin-bottom: 10px;
+    font-size: 15px;
+    
+}
+.js-name-input{
+    padding-bottom: 10px;
+    padding-top: 10px;
+    font-size: 15px;
+}
+.js-date-input{
+    padding-bottom: 10px;
+    padding-top: 10px;
+    font-size: 15px;
+}
+.js-delete-button{
+    padding-bottom: 10px;
+    padding-top: 10px;
+    color:white;
+    background-color: rgb(170, 0, 0);
+    border:none;
+    font-size: 15px;
+    cursor:pointer;
+}
+
+.js-add-button{
+    color:white;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    background-color: green;
+    border:none;
+    font-size: 15px;
+    cursor:pointer;
+}
